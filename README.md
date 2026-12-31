@@ -60,6 +60,15 @@ To use any skill from this repository or upload custom skills, follow the instru
 
 You can use Anthropic's pre-built skills, and upload custom skills, via the Claude API. See the [Skills API Quickstart](https://docs.claude.com/en/api/skills-guide#creating-a-skill) for more.
 
+# Usage Tips
+
+- **Describe the outcome, not just the skill name.** Give Claude the file, task, and desired result, for example: "Use the PDF skill to extract the tables from `report.pdf` into a CSV."
+- **Provide relevant context and examples.** Include source files, sample inputs, formatting preferences, or a reference to expected output so the skill can follow your workflow accurately.
+- **Be specific about constraints.** State required formats, page or section ranges, length limits, and items that must not change.
+- **Use one skill for focused tasks.** For work that spans several stages, describe the complete workflow and let Claude use additional skills when they are needed.
+- **Review generated work before reuse.** Check content, calculations, formatting, links, and source data, especially for critical or customer-facing deliverables.
+- **Test custom skills on real prompts.** Start with a few representative tasks, compare the output, and improve the skill description or instructions when Claude underuses or misapplies the skill.
+
 # Creating a Basic Skill
 
 Skills are simple to create - just a folder with a `SKILL.md` file containing YAML frontmatter and instructions. You can use the **template-skill** in this repository as a starting point:
